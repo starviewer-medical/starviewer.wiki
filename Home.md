@@ -6,3 +6,8 @@ Welcome to the Starviewer wiki!
 * [[Building on Windows]]
 * [[Building on OS X]]
 * [[Building on GNU/Linux]]
+
+# Links
+
+* [Home page](http://starviewer.udg.edu/)
+* [Issue tracker](https://starviewer.atlassian.net/projects/SV/issues/)
