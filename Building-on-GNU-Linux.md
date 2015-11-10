@@ -1,5 +1,5 @@
-Starviewer 0.13
-===============
+Building on GNU/Linux
+=====================
 
 This guide explains how to compile Starviewer 0.13 from scratch on a Debian
 GNU/Linux 8.2 amd64. (With 4GiB of RAM)
